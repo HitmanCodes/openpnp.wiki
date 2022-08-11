@@ -1,7 +1,7 @@
 # nJobs & Conveyor Support
 Welcome to OpenPnP nJobs & Conveyor Support Wiki page.
 
-This page is detailed about the branch named "conveyorSupport". 
+This page is detailed about the branch named "conveyorSupport". https://github.com/HitmanCodes/openpnp/tree/conveyorSupport
 
 The detailed documentation about the OpenPnP software: https://github.com/openpnp/openpnp/wiki
 
