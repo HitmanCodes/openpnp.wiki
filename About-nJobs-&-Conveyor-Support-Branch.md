@@ -56,6 +56,7 @@ Following variables are hardcoded in the JogControlsPanel.java and can be easily
 * actuator = machine.getActuatorByName("Clamping");
 * midActuator = machine.getActuatorByName("0Clamping");
 * Clamping and 0Clamping actuators are used for clamping process. This can be edited to only one clamping actuator actuated and unactuated, before and after job is performed. Shown Below:
+
 ![image](https://user-images.githubusercontent.com/72141209/184109920-62531ce4-c0a2-4c80-a915-3926f5997713.png)
 
 ### Extra Requisites and Editable Codes
